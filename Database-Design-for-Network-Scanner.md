@@ -2,11 +2,11 @@
 This web application allows users to create and execute Nmap-based network scans through a secure REST API. Authenticated users can configure scan types and targets, view results, and track their activity. The backend is implemented using Django REST Framework, with PostgreSQL as the database.
 
 Stores scan configurations and results.
-✅ Scan
+## ✅ Scan
 📁 Located in: scans/models.py
 
 Each scan record stores the configuration and result of a single Nmap execution. Scan status is tracked and results are stored as parsed JSON.
-## Database Design for Network Scanner
+### Database Design for Network Scanner
 
 | Field         | Type             | Description                                 |
 | ------------- | ---------------- | ------------------------------------------- |
@@ -28,7 +28,7 @@ Each scan record stores the configuration and result of a single Nmap execution.
 ## ✅ ActivityLog
 📁 Located in: accounts/models.py
 
-Stores logs of user activity (e.g., login, scan created, password changed).
+Stores logs of user activity.
 
 | Field       | Type             | Description                            |
 | ----------- | ---------------- | -------------------------------------- |
@@ -36,7 +36,7 @@ Stores logs of user activity (e.g., login, scan created, password changed).
 | `action`    | CharField        | Description of the action taken        |
 | `timestamp` | DateTime         | When the action was performed (logged) |
 
-### 🔗 Relationships
+## 🔗 Relationships
 One CustomUser → Many Scan
 One CustomUser → Many ActivityLog
 All relationships are managed with Django’s ORM and foreign keys.
@@ -44,19 +44,17 @@ All relationships are managed with Django’s ORM and foreign keys.
 
 ## 🛠 Implementation Code
 You can view the model implementations directly in the repository:
-
+### CustomUser, ActivityLog:
 network_scanner/accounts/models.py
-→ CustomUser, ActivityLog
 
+### Scan
 network_scanner/scans/models.py)
-→ Scan
 
 
-## 🧠 Design Notes
+
+## Design Notes
 result is stored as JSON for maximum flexibility when storing parsed Nmap output.
-
 status helps track and display scan progress.
-
 ActivityLog enhances accountability and transparency of user actions.
 
 
