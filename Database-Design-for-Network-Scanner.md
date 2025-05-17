@@ -1,7 +1,6 @@
 
 This web application allows users to create and execute Nmap-based network scans through a secure REST API. Authenticated users can configure scan types and targets, view results, and track their activity. The backend is implemented using Django REST Framework, with PostgreSQL as the database.
 
-Stores scan configurations and results.
 ## ✅ Scan
 📁 Located in: scans/models.py
 
