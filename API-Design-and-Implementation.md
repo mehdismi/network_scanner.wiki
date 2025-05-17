@@ -1,0 +1,124 @@
+
+## 🧩 Network Scanner – API Implementation
+This document describes the REST API structure, implementation decisions, authentication system, testing approach, and documentation method for the Network Scanner web project.
+
+## 🔧 Tech Stack Summary
+## Technology Stack
+
+| Component         | Tool                               |
+| ----------------- | ---------------------------------- |
+| Backend Framework | Django REST Framework              |
+| Authentication    | JWT (`rest_framework_simplejwt`)   |
+| API Docs          | Swagger UI via `drf-spectacular`   |
+| Testing           | `pytest` & `coverage`              |
+| Code Quality      | `pylint` (with 3 ignored warnings) |
+
+
+
+
+
+## 🔐 Authentication & Tokens
+All authenticated endpoints require Bearer token in the header.
+```
+Authorization: Bearer <access_token>
+```
+## Authentication Endpoints
+
+| Method | Endpoint                 | Description                         |
+| ------ | ------------------------ | ----------------------------------- |
+| POST   | `/api/v1/token/`         | Obtain JWT access + refresh tokens |
+| POST   | `/api/v1/token/refresh/` | Refresh access token               |
+
+
+
+
+
+👤 Account Management
+
+Method | Endpoint | Description
+-- | -- | --
+POST | /api/v1/accounts/register/ | Register a new user
+POST | /api/v1/accounts/logout/ | Logout the current user
+GET | /api/v1/accounts/activity/ | Get list of user actions
+GET | /api/v1/accounts/profile/{id}/ | View profile of user with ID
+PUT | /api/v1/accounts/profile/{id}/ | Fully update user profile
+PATCH | /api/v1/accounts/profile/{id}/ | Partially update user profile
+DELETE | /api/v1/accounts/profile/{id}/ | Delete the user account
+PUT | /api/v1/accounts/change-password/ | Fully change password
+PATCH | /api/v1/accounts/change-password/ | Partial password change (if supported)
+
+## 📡 Scan Management API
+
+Method | Endpoint | Description
+-- | -- | --
+GET | /api/v1/scans/ | List all scans of current user
+POST | /api/v1/scans/ | Create a new scan
+GET | /api/v1/scans/{id}/ | Retrieve scan details
+PUT | /api/v1/scans/{id}/ | Fully update a scan configuration
+PATCH | /api/v1/scans/{id}/ | Partially update a scan
+DELETE | /api/v1/scans/{id}/ | Delete scan
+POST | /api/v1/scans/{id}/run/ | Run the scan (execute Nmap)
+POST | /api/v1/scans/{id}/cancel/ | Cancel an ongoing scan
+GET | /api/v1/scans/dashboard/summary/ | Get scan statistics summary
+
+
+## 🧪 Testing & Code Quality
+✅ Testing
+Framework: pytest, pytest-django
+
+Run tests:
+```
+pytest
+```
+
+
+## 📚 API Documentation (Swagger)
+Live Swagger UI:
+http://localhost:8000/api/docs/
+
+OpenAPI schema (JSON):
+http://localhost:8000/api/schema/
+
+Swagger is powered by drf-spectacular, with Bearer token authentication support for testing endpoints directly in browser.
+
+
+## 📂 Code Structure
+
+File/Path | Description
+-- | --
+accounts/urls.py | Routing for user endpoints
+scans/urls.py | Routing for scan API
+accounts/views.py | Registration, profile, password, activity log
+scans/views.py | Scan logic & dashboard
+network_scanner/urls.py | Root project routes, token, swagger
+
+## 🖥️ Demo Requirements
+You must demonstrate the following:
+
+✅ Register / login using Swagger
+✅ Create + run scan
+✅ Fetch dashboard summary
+✅ Run pytest and show passing tests
+✅ Show coverage report
+✅ Show pylint results with minimal warnings
+✅ Confirm Swagger /api/docs/ loads and works interactively
+
+
+
+
+
+
+
+
+
+
+## ✅ 🔧 Design Overview
+Framework: Django REST Framework
+
+Authentication: JWT (via rest_framework_simplejwt)
+
+Authorization: Authenticated users can access only their own scans.
+
+API Structure: Follows RESTful design. Each resource is exposed as an endpoint.
+
+Status handling: All scan records have a status field (Pending, Running, Complete).
