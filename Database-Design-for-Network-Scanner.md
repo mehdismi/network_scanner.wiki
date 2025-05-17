@@ -36,8 +36,11 @@ Stores logs of user activity.
 | `timestamp` | DateTime         | When the action was performed (logged) |
 
 ## 🔗 Relationships
+
 One CustomUser → Many Scan
+
 One CustomUser → Many ActivityLog
+
 All relationships are managed with Django’s ORM and foreign keys.
 
 
