@@ -70,11 +70,20 @@ Run tests:
 ```
 pytest
 ```
+![test1](https://github.com/user-attachments/assets/7a6dab7f-78f5-4630-9136-98764fe7fcf2)
+![test2](https://github.com/user-attachments/assets/84142978-c50c-4503-9c8b-d307a8555cb3)
+![test3](https://github.com/user-attachments/assets/918a67fd-5422-4a19-b437-18df44946f93)
+
+
 ## ✅ Linting
 Run Pylint:
 ```
 pylint accounts scans
 ```
+
+
+![test account](https://github.com/user-attachments/assets/94e73ff7-ebb1-4afc-8e82-ee62ff96d7e1)
+![test scans](https://github.com/user-attachments/assets/aedf5704-2ce9-4600-b291-0f87b0df6d3f)
 
 ## ✅ 🔧 Design Overview
 Framework: Django REST Framework
@@ -126,7 +135,5 @@ You must demonstrate the following:
 ✅ Confirm Swagger /api/docs/ loads and works interactively
 
 
-![test account](https://github.com/user-attachments/assets/94e73ff7-ebb1-4afc-8e82-ee62ff96d7e1)
-![test scans](https://github.com/user-attachments/assets/aedf5704-2ce9-4600-b291-0f87b0df6d3f)
 
 ![api](https://github.com/user-attachments/assets/b1ad1229-cfda-4373-b7c4-d06abf0baf17)
