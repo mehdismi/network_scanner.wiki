@@ -35,7 +35,7 @@ Swagger API docs → http://localhost:8000/api/docs/
 
 React frontend → http://localhost:3000/
 
-Replace your-username with your GitHub account name.
+
 
 ## Author
 Mohammad Mahdi Salmani
