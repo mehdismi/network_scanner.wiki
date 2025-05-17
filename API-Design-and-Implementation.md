@@ -2,7 +2,7 @@
 ## Network Scanner – API Implementation
 This document describes the REST API structure, implementation decisions, authentication system, testing approach, and documentation method for the Network Scanner web project.
 
-## 🔧 Tech Stack Summary
+## Tech Stack Summary
 ## Technology Stack
 
 | Component         | Tool                               |
