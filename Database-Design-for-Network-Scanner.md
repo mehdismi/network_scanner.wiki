@@ -1,8 +1,8 @@
 
 This web application allows users to create and execute Nmap-based network scans through a secure REST API. Authenticated users can configure scan types and targets, view results, and track their activity. The backend is implemented using Django REST Framework, with PostgreSQL as the database.
 
-## ✅ Scan
-📁 Located in: scans/models.py
+## Scan
+Located in: scans/models.py
 
 Each scan record stores the configuration and result of a single Nmap execution. Scan status is tracked and results are stored as parsed JSON.
 ### Database Design for Network Scanner
@@ -24,8 +24,8 @@ Each scan record stores the configuration and result of a single Nmap execution.
 
 
 
-## ✅ ActivityLog
-📁 Located in: accounts/models.py
+## ActivityLog
+Located in: accounts/models.py
 
 Stores logs of user activity.
 
@@ -35,7 +35,7 @@ Stores logs of user activity.
 | `action`    | CharField        | Description of the action taken        |
 | `timestamp` | DateTime         | When the action was performed (logged) |
 
-## 🔗 Relationships
+## Relationships
 
 One CustomUser → Many Scan
 
@@ -44,7 +44,7 @@ One CustomUser → Many ActivityLog
 All relationships are managed with Django’s ORM and foreign keys.
 
 
-## 🛠 Implementation Code
+## Implementation Code
 You can view the model implementations directly in the repository:
 ### CustomUser, ActivityLog:
 network_scanner/accounts/models.py
@@ -64,8 +64,8 @@ ActivityLog enhances accountability and transparency of user actions.
 
 
 
-## ✅ CustomUser
-📁 Located in: accounts/models.py
+## CustomUser
+Located in: accounts/models.py
 
 Custom user model extending Django's AbstractUser. It supports user registration and authentication using a username and password.
 ## Custom User Model
