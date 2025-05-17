@@ -3,14 +3,13 @@
 This document describes the REST API structure, implementation decisions, authentication system, testing approach, and documentation method for the Network Scanner web project.
 
 ## Tech Stack Summary
-## Technology Stack
 
 | Component         | Tool                               |
 | ----------------- | ---------------------------------- |
 | Backend Framework | Django REST Framework              |
 | Authentication    | JWT (`rest_framework_simplejwt`)   |
 | API Docs          | Swagger UI via `drf-spectacular`   |
-| Testing           | `pytest` & `coverage`              |
+| Testing           | `pytest`             |
 | Code Quality      | `pylint` (with 3 ignored warnings) |
 
 
