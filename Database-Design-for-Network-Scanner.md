@@ -56,8 +56,11 @@ network_scanner/scans/models.py)
 
 ## Design Notes
 result is stored as JSON for maximum flexibility when storing parsed Nmap output.
+
 status helps track and display scan progress.
+
 ActivityLog enhances accountability and transparency of user actions.
+
 
 
 
