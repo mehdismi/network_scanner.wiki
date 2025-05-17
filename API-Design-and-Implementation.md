@@ -1,5 +1,5 @@
 
-## 🧩 Network Scanner – API Implementation
+## Network Scanner – API Implementation
 This document describes the REST API structure, implementation decisions, authentication system, testing approach, and documentation method for the Network Scanner web project.
 
 ## 🔧 Tech Stack Summary
@@ -17,7 +17,7 @@ This document describes the REST API structure, implementation decisions, authen
 
 
 
-## 🔐 Authentication & Tokens
+## Authentication & Tokens
 All authenticated endpoints require Bearer token in the header.
 ```
 Authorization: Bearer <access_token>
@@ -33,7 +33,7 @@ Authorization: Bearer <access_token>
 
 
 
-👤 Account Management
+Account Management
 
 Method | Endpoint | Description
 -- | -- | --
@@ -47,7 +47,7 @@ DELETE | /api/v1/accounts/profile/{id}/ | Delete the user account
 PUT | /api/v1/accounts/change-password/ | Fully change password
 PATCH | /api/v1/accounts/change-password/ | Partial password change (if supported)
 
-## 📡 Scan Management API
+## Scan Management API
 
 Method | Endpoint | Description
 -- | -- | --
@@ -62,8 +62,8 @@ POST | /api/v1/scans/{id}/cancel/ | Cancel an ongoing scan
 GET | /api/v1/scans/dashboard/summary/ | Get scan statistics summary
 
 
-## 🧪 Testing & Code Quality
-✅ Testing
+## Testing & Code Quality
+### Testing
 Framework: pytest, pytest-django
 
 Run tests:
@@ -75,7 +75,7 @@ pytest
 ![test3](https://github.com/user-attachments/assets/918a67fd-5422-4a19-b437-18df44946f93)
 
 
-## ✅ Linting
+### Linting
 Run Pylint:
 ```
 pylint accounts scans
@@ -85,7 +85,7 @@ pylint accounts scans
 ![test account](https://github.com/user-attachments/assets/94e73ff7-ebb1-4afc-8e82-ee62ff96d7e1)
 ![test scans](https://github.com/user-attachments/assets/aedf5704-2ce9-4600-b291-0f87b0df6d3f)
 
-## ✅ 🔧 Design Overview
+## Design Overview
 Framework: Django REST Framework
 
 Authentication: JWT (via rest_framework_simplejwt)
@@ -97,7 +97,7 @@ API Structure: Follows RESTful design. Each resource is exposed as an endpoint.
 Status handling: All scan records have a status field (Pending, Running, Complete).
 
 
-## 📚 API Documentation (Swagger)
+## API Documentation (Swagger)
 Live Swagger UI:
 http://localhost:8000/api/docs/
 
@@ -107,7 +107,7 @@ http://localhost:8000/api/schema/
 Swagger is powered by drf-spectacular, with Bearer token authentication support for testing endpoints directly in browser.
 
 
-## 📂 Code Structure
+## Code Structure
 
 File/Path | Description
 -- | --
@@ -117,7 +117,7 @@ accounts/views.py | Registration, profile, password, activity log
 scans/views.py | Scan logic & dashboard
 network_scanner/urls.py | Root project routes, token, swagger
 
-## 🖥️ Demo Requirements
+## Demo Requirements
 You must demonstrate the following:
 
 ✅ Register / login
