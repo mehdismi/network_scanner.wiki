@@ -127,8 +127,6 @@ You must demonstrate the following:
 
 ✅ Run pytest and show passing tests
 
-✅ Show coverage report
-
 ✅ Show pylint results with minimal warnings
 
 ✅ Confirm Swagger /api/docs/ loads and works interactively
