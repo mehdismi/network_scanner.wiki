@@ -70,6 +70,12 @@ Run tests:
 ```
 pytest
 ```
+## ✅ Linting
+Run Pylint:
+```
+pylint accounts scans
+```
+
 
 
 ## 📚 API Documentation (Swagger)
@@ -95,7 +101,7 @@ network_scanner/urls.py | Root project routes, token, swagger
 ## 🖥️ Demo Requirements
 You must demonstrate the following:
 
-✅ Register / login using Swagger
+✅ Register / login
 ✅ Create + run scan
 ✅ Fetch dashboard summary
 ✅ Run pytest and show passing tests
@@ -106,6 +112,8 @@ You must demonstrate the following:
 
 
 
+![test account](https://github.com/user-attachments/assets/94e73ff7-ebb1-4afc-8e82-ee62ff96d7e1)
+![test scans](https://github.com/user-attachments/assets/aedf5704-2ce9-4600-b291-0f87b0df6d3f)
 
 
 
