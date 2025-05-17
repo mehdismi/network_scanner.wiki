@@ -78,5 +78,6 @@ Custom user model extending Django's AbstractUser. It supports user registration
 | `password`   | CharField | Encrypted password (handled by Django)      |
 
 ### Relations:
-One user can have many scans
-One user can have many activity logs
+One user can have many scans.
+
+One user can have many activity logs.
