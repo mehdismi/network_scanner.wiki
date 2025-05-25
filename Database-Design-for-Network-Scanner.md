@@ -50,7 +50,7 @@ You can view the model implementations directly in the repository:
 network_scanner/accounts/models.py
 
 ### Scan
-network_scanner/scans/models.py)
+network_scanner/scans/models.py
 
 
 
