@@ -49,7 +49,7 @@ You can view the model implementations directly in the repository:
 ### CustomUser, ActivityLog:
 network_scanner/accounts/models.py
 
-### Scan
+### Scan:
 network_scanner/scans/models.py
 
 
