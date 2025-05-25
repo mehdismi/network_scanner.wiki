@@ -117,19 +117,18 @@ scans/views.py | Scan logic & dashboard
 network_scanner/urls.py | Root project routes, token, swagger
 
 ## Demo Requirements
-You must demonstrate the following:
 
-✅ Register / login
+- Register / login
 
-✅ Create + run scan
+- Create + run scan
 
-✅ Fetch dashboard summary
+- Fetch dashboard summary
 
-✅ Run pytest and show passing tests
+- Run pytest and show passing tests
 
-✅ Show pylint results with minimal warnings
+- Show pylint results with minimal warnings
 
-✅ Confirm Swagger /api/docs/ loads and works interactively
+- Confirm Swagger /api/docs/ loads and works interactively
 
 
 
