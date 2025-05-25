@@ -10,7 +10,7 @@ This document describes the REST API structure, implementation decisions, authen
 | Authentication    | JWT (`rest_framework_simplejwt`)   |
 | API Docs          | Swagger UI via `drf-spectacular`   |
 | Testing           | `pytest`             |
-| Code Quality      | `pylint` (with 3 ignored warnings) |
+| Code Quality      | `pylint` |
 
 
 
