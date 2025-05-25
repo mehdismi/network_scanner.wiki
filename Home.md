@@ -39,7 +39,9 @@ React frontend → http://localhost:3000/
 
 ## Author
 Mohammad Mahdi Salmani
+
 Mohammad.salmani@oulu.fi
+
 University of Oulu — Master's in Web Development
 
 
