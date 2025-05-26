@@ -32,9 +32,9 @@ Database | PostgreSQL
 
 ## Access:
 
-Swagger API docs → http://<YourServerIP>:8000/api/docs/
+Swagger API docs → http://YourServerIP:8000/api/docs/
 
-React frontend → http://<YourServer IP>:8080/
+React frontend → http://YourServerIP:8080/
 
 
 
