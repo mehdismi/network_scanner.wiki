@@ -28,6 +28,7 @@ Auth | JWT (SimpleJWT)
 Scanning | Nmap
 Documentation | drf-spectacular + Swagger UI
 Database | PostgreSQL
+| Web server           | Nginx   |
 
 ## Access:
 
