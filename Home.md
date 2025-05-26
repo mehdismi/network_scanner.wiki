@@ -34,7 +34,7 @@ Database | PostgreSQL
 
 Swagger API docs → http://localhost:8000/api/docs/
 
-React frontend → http://localhost:3000/
+React frontend → http://localhost:8080/
 
 
 
